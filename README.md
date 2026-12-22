@@ -23,6 +23,6 @@ A TypeScript web application that turns a static restaurant menu into a guided d
 ## Getting Started (Local Setup)
 1. Clone the repository:
    ```bash
-   git clone [https://github.com/mtaaax17/ict.git](https://github.com/mtaaax17/ict.git)
+   git clone https://github.com/mtaaax17/ict.git
    ```
    
