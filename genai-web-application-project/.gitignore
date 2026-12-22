@@ -1,0 +1,10 @@
+.env*
+!.env.example
+.streamlit/secrets.toml
+node_modules/
+.next/
+.vercel/
+*.tsbuildinfo
+.venv/
+__pycache__/
+.DS_Store
